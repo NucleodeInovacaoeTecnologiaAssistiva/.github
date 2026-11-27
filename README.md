@@ -1,17 +1,17 @@
-<!-- <div align="center">
-  <img src="link_para_a_imagem_do_logo.jpg" alt="Logótipo Sonaris" width="400"/>
-</div> -->
+# Governança e Configuração da Organização — GTA
 
-# Sonaris - Grupo de Tecnologias Assistivas
+Este repositório centraliza a página inicial, as diretrizes de fluxo de trabalho e os modelos acessíveis de issues e Pull Requests da organização **Grupo de Tecnologias Assistivas (GTA)**.
 
-[![Status](https://img.shields.io/badge/Status-Em_Desenvolvimento-yellow.svg)]()
-[![Curso](https://img.shields.io/badge/Curso-Bacharelado_em_TI-blue.svg)]()
+## Arquivos principais
 
-Bem-vindo(a) ao repositório oficial do **Sonaris**! Somos um grupo de investigação e desenvolvimento focado na criação de ferramentas assistivas voltadas para a autonomia e a inclusão social através da tecnologia.
+- [profile/README.md](profile/README.md): página principal da organização no GitHub, com a visão geral dos projetos e o resumo do fluxo de trabalho.
+- [CONTRIBUTING.md](CONTRIBUTING.md): guia completo de contribuição (sprints de 15 dias, fluxo `main` + `develop` + `feature`, Conventional Commits, Pull Requests com revisão obrigatória e boas práticas de acessibilidade).
+- [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE/): formulários acessíveis (`.yml`) aplicados em toda a organização para Tarefa de Desenvolvimento, Pesquisa e Estudo, Documentação e Bug.
+- [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md): modelo padrão de Pull Request da organização.
 
-Nascido da união entre o processo de aprendizagem académica e a resolução de problemas reais, o Sonaris funciona como um laboratório prático. Aqui, aplicamos conceitos de engenharia de software, algoritmos, redes e design inclusivo para construir soluções de impacto.
+## Repositórios da organização
 
-### 🎯 O Nosso Foco
-O nosso projeto principal aborda um dos maiores desafios de acessibilidade espacial: **a navegação em ambientes fechados (indoor)**. 
-
-Através da integração de trilateração Wi-Fi, algoritmos de busca em grafos sobre a planta digital dos edifícios e interfaces assistivas de voz, o nosso sistema atua como um guia em tempo real para pessoas com baixa visão ou cegueira, transformando espaços complexos em ambientes acessíveis, seguros e mapeados.
+- [accessway](https://github.com/grupo-de-tecnologias-assistivas/accessway) — Projeto 1: navegação indoor acessível via Wi-Fi e voz.
+- [leitura-propria-voz](https://github.com/grupo-de-tecnologias-assistivas/leitura-propria-voz) — Projeto 2: leitura de textos com a própria voz do usuário.
+- [Estudos](https://github.com/grupo-de-tecnologias-assistivas/Estudos) — ambiente base e histórico inicial de estudos do grupo.
+- [GTA-Kanban](https://github.com/orgs/grupo-de-tecnologias-assistivas/projects/1) — quadro de acompanhamento das sprints de 15 dias.

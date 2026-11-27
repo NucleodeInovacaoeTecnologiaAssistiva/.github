@@ -1,0 +1,49 @@
+name: Tarefa de Desenvolvimento
+description: Nova funcionalidade, migração técnica (ex. KMP) ou implementação de hardware e software.
+title: "[Projeto] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Preencha os campos abaixo para registrar uma tarefa técnica. Ao finalizar o trabalho, abra um Pull Request da sua branch feature para develop referenciando esta issue.
+  - type: dropdown
+    id: projeto
+    attributes:
+      label: Projeto relacionado
+      description: Selecione a qual iniciativa esta tarefa pertence.
+      options:
+        - Accessway (Projeto 1)
+        - Leitura com a Própria Voz (Projeto 2)
+        - Organização / Geral
+    validations:
+      required: true
+  - type: input
+    id: sprint
+    attributes:
+      label: Sprint prevista
+      description: Informe o número ou período da sprint de 15 dias, se já definido.
+      placeholder: "Ex.: Sprint 2 (28/11 a 12/12)"
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo da tarefa
+      description: Descreva o que precisa ser implementado ou validado e o motivo.
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Critérios de conclusão
+      description: Liste as entregas esperadas para considerar esta tarefa concluída.
+      value: |
+        - [ ] Implementação ou validação concluída em branch `feature/...`
+        - [ ] Commits seguindo Conventional Commits
+        - [ ] Pull Request revisado e aprovado por pelo menos 1 membro
+    validations:
+      required: true
+  - type: textarea
+    id: acessibilidade
+    attributes:
+      label: Requisitos de acessibilidade (se aplicável)
+      description: Informe cuidados necessários com leitor de tela (TalkBack/NVDA), retorno auditivo ou usabilidade assistiva.

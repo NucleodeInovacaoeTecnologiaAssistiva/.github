@@ -1,0 +1,46 @@
+name: Pesquisa e Estudo
+description: Estudo técnico, experimento exploratório ou apresentação para Journal Club e Sprint Review.
+title: "[Pesquisa] "
+labels: ["pesquisa"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use este formulário para estudos e pesquisas dos Projetos 1 e 2. Os materiais encontrados devem ser compartilhados com o grupo e registrados na pasta pública de estudos do repositório.
+  - type: dropdown
+    id: projeto
+    attributes:
+      label: Projeto relacionado
+      description: Selecione o projeto associado a este estudo.
+      options:
+        - Accessway (Projeto 1)
+        - Leitura com a Própria Voz (Projeto 2)
+        - Estudos Gerais / Journal Club
+    validations:
+      required: true
+  - type: textarea
+    id: tema
+    attributes:
+      label: Tema e perguntas da pesquisa
+      description: Explique o que será investigado, comparado ou testado.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos ou entregáveis esperados
+      description: Defina o que será entregue ao final desta pesquisa (ex. resumo comparativo, notebook de teste, apresentação).
+    validations:
+      required: true
+  - type: textarea
+    id: referencias
+    attributes:
+      label: Referências iniciais
+      description: Links, bibliotecas, artigos ou exemplos que servem de ponto de partida.
+  - type: checkboxes
+    id: compartilhamento
+    attributes:
+      label: Compromissos de compartilhamento
+      options:
+        - label: Registrar o material e as conclusões na pasta pública de estudos do repositório
+        - label: Apresentar resultados no Journal Club ou na Sprint Review ao final da sprint

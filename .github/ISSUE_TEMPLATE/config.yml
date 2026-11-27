@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Quadro GTA-Kanban
+    url: https://github.com/orgs/grupo-de-tecnologias-assistivas/projects/1
+    about: Acompanhe o andamento das sprints de 15 dias e os estudos em andamento.
+  - name: Guia de Contribuição e Flow
+    url: https://github.com/grupo-de-tecnologias-assistivas/.github/blob/main/CONTRIBUTING.md
+    about: Consulte o padrão de branches, Conventional Commits e revisão de Pull Requests.

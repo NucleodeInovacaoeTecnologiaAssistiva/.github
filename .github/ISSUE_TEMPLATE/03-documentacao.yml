@@ -1,0 +1,29 @@
+name: Documentação e Organização
+description: Atualização de READMEs, guias de fluxo, atas de reunião ou organização de repositórios.
+title: "[Docs] "
+labels: ["documentacao"]
+body:
+  - type: dropdown
+    id: escopo
+    attributes:
+      label: Escopo da documentação
+      description: Indique onde a documentação ou organização será aplicada.
+      options:
+        - Organização (.github)
+        - Accessway (Projeto 1)
+        - Leitura com a Própria Voz (Projeto 2)
+        - Estudos Gerais
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que precisa ser documentado ou ajustado
+      description: Descreva as informações que precisam ser criadas, validadas ou atualizadas.
+    validations:
+      required: true
+  - type: textarea
+    id: arquivos
+    attributes:
+      label: Arquivos ou links envolvidos
+      description: Liste os caminhos de arquivos ou páginas relacionadas.

@@ -1,0 +1,44 @@
+name: Relato de Problema (Bug)
+description: Relatar erro no código, falha no ambiente de estudo ou barreira de acessibilidade.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: projeto
+    attributes:
+      label: Projeto relacionado
+      description: Informe onde o problema ocorreu.
+      options:
+        - Accessway (Projeto 1)
+        - Leitura com a Própria Voz (Projeto 2)
+        - Estudos Gerais
+        - Organização / Fluxo GitHub
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição do problema
+      description: Explique de forma clara o que está acontecendo.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      description: Liste passo a passo como reproduzir o erro.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Comportamento esperado
+      description: Descreva o que deveria acontecer no lugar do erro.
+    validations:
+      required: true
+  - type: checkboxes
+    id: acessibilidade
+    attributes:
+      label: Impacto em acessibilidade
+      options:
+        - label: Este problema afeta leitor de tela (TalkBack, NVDA, VoiceOver) ou outra tecnologia assistiva
