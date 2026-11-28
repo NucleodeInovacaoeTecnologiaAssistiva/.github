@@ -1,4 +1,4 @@
-# Grupo de Tecnologias Assistivas (GTA)
+# NITA — Núcleo de Inovação e Tecnologia Assistiva
 
 [![Status](https://img.shields.io/badge/Status-Em_Desenvolvimento-yellow.svg)](#projetos-ativos)
 [![Curso](https://img.shields.io/badge/Curso-Bacharelado_em_TI_IMD_UFRN-blue.svg)](#sobre-o-gta)
@@ -7,11 +7,9 @@
 
 ---
 
-## Sobre o GTA
+## Sobre o NITA
 
-O **Grupo de Tecnologias Assistivas (GTA)** é formado por professores e estudantes do **Bacharelado em Tecnologia da Informação (BTI)** do **Instituto Metrópole Digital (IMD/UFRN)**. Unimos o aprendizado acadêmico à engenharia de software, redes, algoritmos, hardware e design inclusivo para resolver desafios reais de acessibilidade.
-
-*(Nota: o nome definitivo do grupo — mantendo o termo "assistiva" — e os nomes finais dos projetos estão em processo de votação interna, assim como a criação da nova identidade visual com mapa e símbolo de Wi-Fi.)*
+O **NITA — Núcleo de Inovação e Tecnologia Assistiva** é formado por professores e estudantes do **Bacharelado em Tecnologia da Informação (BTI)** do **Instituto Metrópole Digital (IMD/UFRN)**. Unimos o aprendizado acadêmico à engenharia de software, redes, algoritmos, hardware e design inclusivo para resolver desafios reais de acessibilidade.
 
 ## Objetivo Geral
 
@@ -21,7 +19,7 @@ Pesquisar, prototipar e validar soluções tecnológicas assistivas abertas e ac
 
 ## Projetos Ativos
 
-### 1. Accessway (Projeto 1 — Navegação Indoor)
+### 1.MIRA - Mobilidade Inteligente por Roteamento e Acesso (Projeto 1 — Navegação Indoor)
 
 - **Repositório:** [grupo-de-tecnologias-assistivas/accessway](https://github.com/grupo-de-tecnologias-assistivas/accessway)
 - **Estudos e documentação:** [accessway/docs](https://github.com/grupo-de-tecnologias-assistivas/accessway/tree/main/docs)
@@ -32,7 +30,7 @@ Aplicativo móvel de orientação em ambientes fechados (**GPS Indoor**) para pe
 - **Roteamento e Trilateração:** mapeamento digital em grafo e algoritmos de busca/trilateração para indicar onde a pessoa está e guiá-la até o destino.
 - **Portabilidade e Acessibilidade:** migração do projeto para **Kotlin Multiplatform (KMP)**, interface assistiva por voz e suporte previsto a **fones de condução óssea**.
 
-### 2. Leitura com a Própria Voz (Projeto 2 — Nome em definição)
+### 2. LePraMim (Projeto 2 — Nome em definição)
 
 - **Repositório:** [grupo-de-tecnologias-assistivas/leitura-propria-voz](https://github.com/grupo-de-tecnologias-assistivas/leitura-propria-voz)
 - **Estudos e pesquisas:** [leitura-propria-voz/estudos](https://github.com/grupo-de-tecnologias-assistivas/leitura-propria-voz/tree/main/estudos)
